@@ -379,7 +379,7 @@ test('replace-mode lookups must match only the toolkit progress markers', () => 
     assert.throws(() => validateExercise(root), /find-comment must be scoped/);
   }
 });
-
+//testcomment
 test('checkout repository check ignores uses casing and quoting', () => {
   for (const uses of ['uses: Actions/Checkout@v6', "uses: 'actions/checkout@v6'", 'uses: "ACTIONS/CHECKOUT@v6"']) {
     const root = copyMetadata();
