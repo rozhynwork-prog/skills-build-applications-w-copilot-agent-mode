@@ -24,7 +24,6 @@ export async function createActivity(input: unknown) {
   if (!user || !team) {
     throw Object.assign(new Error('User or team not found'), { status: 404 });
   }
-
   const activity = await Activity.create({
     user: userId,
     team: teamId,

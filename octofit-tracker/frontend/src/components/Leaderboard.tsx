@@ -22,7 +22,7 @@ export default function Leaderboard() {
       <ol className="list-group list-group-numbered">
         {leaderboard.map((entry) => (
           <li className="list-group-item" key={entry.teamName}>
-            {entry.teamName}: {entry.totalPoints}
+            {entry.teamName}: {entry.totalPoints} points
           </li>
         ))}
       </ol>
